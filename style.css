@@ -1,0 +1,18 @@
+body{ background-color: rgb(35, 53, 83); color: white;text-align: center;font-family: sans-serif  ;}
+table{ border: 2px solid ;}
+table > tr,th {border: 2px solid;}
+table {width: 100%; height: 130px;}
+table {border-collapse: collapse;}
+
+.m1{background-color:orangered;
+
+}
+
+.h2{background-color:#19263e;}
+.m5{ height: 300; border-radius: 20px;}
+.m3{border-radius: 20px;}
+div{background-color: #19263e; width:300px; padding: 20px;
+margin: 50px auto; border-radius: 20px;}
+.css{ color: orange;}
+.html{color: orange;}
+.n2{border-radius: 20px; }
